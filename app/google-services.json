@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387403482876",
+    "project_id": "webrtc-aeeac",
+    "storage_bucket": "webrtc-aeeac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387403482876:android:c9a9da7367e49cc3067979",
+        "android_client_info": {
+          "package_name": "com.example.webrtc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRQpm2nhFjTFlkKf-pbk-C1ujwUuuTT1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
